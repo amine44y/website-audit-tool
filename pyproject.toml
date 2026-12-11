@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "website-audit-tool"
+version = "1.0.0"
+description = "Single-page SEO, accessibility, and performance checks for URLs and local HTML files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amine" }]
+keywords = ["seo", "accessibility", "website-audit", "html", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+website-audit = "website_audit_tool.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["website_audit_tool*"]
