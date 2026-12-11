@@ -1,0 +1,194 @@
+{
+  "score": 91,
+  "category_scores": {
+    "Accessibility": 86,
+    "Content": 88,
+    "Performance": 100,
+    "SEO": 96
+  },
+  "page": {
+    "source": "examples/sample.html",
+    "source_type": "file",
+    "final_url": null,
+    "status_code": null,
+    "response_time_ms": null,
+    "content_type": "text/html",
+    "page_size_bytes": 2346,
+    "lang": "en",
+    "title": "Atlas Kitchen Storage | Practical Home Organizers",
+    "title_length": 49,
+    "meta_description": "Shop practical kitchen storage, drawer organizers, spice racks, and space-saving tools designed for small homes, clear pricing, and fast local delivery.",
+    "meta_description_length": 152,
+    "canonical": "https://example.com/kitchen-storage",
+    "heading_count": 5,
+    "image_count": 2,
+    "images_missing_alt": 1,
+    "link_count": 7,
+    "text_word_count": 114
+  },
+  "checks": [
+    {
+      "id": "title",
+      "category": "SEO",
+      "title": "Title tag",
+      "status": "pass",
+      "points": 12,
+      "max_points": 12,
+      "message": "Title is 49 characters, within the recommended 30–60 range.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "meta_description",
+      "category": "SEO",
+      "title": "Meta description",
+      "status": "pass",
+      "points": 10,
+      "max_points": 10,
+      "message": "Meta description is 152 characters, within the recommended 120–160 range.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "h1",
+      "category": "Content",
+      "title": "Single H1",
+      "status": "pass",
+      "points": 8,
+      "max_points": 8,
+      "message": "Exactly one non-empty H1 was found.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "heading_hierarchy",
+      "category": "Accessibility",
+      "title": "Heading hierarchy",
+      "status": "pass",
+      "points": 7,
+      "max_points": 7,
+      "message": "5 headings follow a logical hierarchy.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "image_alt",
+      "category": "Accessibility",
+      "title": "Image alt text",
+      "status": "warn",
+      "points": 4.5,
+      "max_points": 9,
+      "message": "1 of 2 images are missing alt text. Examples: images/spice-rack.jpg.",
+      "recommendation": "Add concise alt text to informative images; use empty alt only for decorative images.",
+      "priority": "medium"
+    },
+    {
+      "id": "links",
+      "category": "Content",
+      "title": "Links and anchors",
+      "status": "warn",
+      "points": 6,
+      "max_points": 8,
+      "message": "7 links found; broken anchors: #missing-section.",
+      "recommendation": "Fix empty/placeholder links and point anchors to existing element IDs.",
+      "priority": "low"
+    },
+    {
+      "id": "link_text",
+      "category": "Accessibility",
+      "title": "Descriptive link text",
+      "status": "pass",
+      "points": 5,
+      "max_points": 5,
+      "message": "Links have descriptive text or accessible labels.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "viewport",
+      "category": "Accessibility",
+      "title": "Responsive viewport",
+      "status": "pass",
+      "points": 6,
+      "max_points": 6,
+      "message": "A responsive viewport meta tag is present.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "language",
+      "category": "Accessibility",
+      "title": "Document language",
+      "status": "pass",
+      "points": 5,
+      "max_points": 5,
+      "message": "Document language is declared as 'en'.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "canonical",
+      "category": "SEO",
+      "title": "Canonical URL",
+      "status": "pass",
+      "points": 6,
+      "max_points": 6,
+      "message": "Canonical URL is declared: https://example.com/kitchen-storage.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "open_graph",
+      "category": "SEO",
+      "title": "Open Graph metadata",
+      "status": "warn",
+      "points": 5.2,
+      "max_points": 7,
+      "message": "Missing Open Graph fields: og:image.",
+      "recommendation": "Add the missing Open Graph fields for reliable social previews.",
+      "priority": "low"
+    },
+    {
+      "id": "robots",
+      "category": "SEO",
+      "title": "Robots meta",
+      "status": "pass",
+      "points": 5,
+      "max_points": 5,
+      "message": "No restrictive robots meta tag was found.",
+      "recommendation": "",
+      "priority": "none"
+    },
+    {
+      "id": "page_size",
+      "category": "Performance",
+      "title": "HTML page size",
+      "status": "pass",
+      "points": 6,
+      "max_points": 6,
+      "message": "HTML document is 2.3 KB.",
+      "recommendation": "",
+      "priority": "none"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "category": "Accessibility",
+      "check": "Image alt text",
+      "recommendation": "Add concise alt text to informative images; use empty alt only for decorative images."
+    },
+    {
+      "priority": "low",
+      "category": "Content",
+      "check": "Links and anchors",
+      "recommendation": "Fix empty/placeholder links and point anchors to existing element IDs."
+    },
+    {
+      "priority": "low",
+      "category": "SEO",
+      "check": "Open Graph metadata",
+      "recommendation": "Add the missing Open Graph fields for reliable social previews."
+    }
+  ]
+}
